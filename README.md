@@ -32,7 +32,7 @@ I'm **seeking full-time roles in software engineering and machine learning**.
 
 - **What I build:** backend services, distributed systems and machine learning applications
 - **Interests:** request scheduling, model monitoring, explainable ML and retrieval-augmented generation (RAG)
-- **Recent focus:** comparing 10 scheduling and admission policies on synthetic train bookings in [RailBook](https://github.com/Prabhu0305/railbook-booking-simulator)
+- **Recent focus:** comparing 10 scheduling and admission policies on synthetic train bookings in [RailBook](https://github.com/Prabhu0305/railbook-booking-simulator), a four-person course project
 - **Experience:** tested DASS Bridge releases at Dass Scientific Research Labs and worked with steel plant safety staff on a video benchmark at IIT Bhilai
 <!-- PLACEHOLDER (currently learning): e.g.
 - **Currently learning:** ...
